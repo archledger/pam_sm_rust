@@ -1,13 +1,12 @@
 # pamsm (maintenance fork)
 
 > This repository is the GitHub-only fork of `pamsm` maintained for
-> [irlume](https://github.com/archledger/irlume). It preserves upstream history
-> and GPL-3.0-only licensing while carrying audited hardening changes for
-> Linux-PAM module safety. It is **not** published to crates.io. See
+> [irlume](https://github.com/archledger/irlume). Archledger maintains the
+> Linux-PAM binding under **GPL-3.0-or-later** and preserves upstream history.
+> This fork is **not** published to crates.io. See
 > [IRLUME-MAINTENANCE.md](IRLUME-MAINTENANCE.md) before consuming a fork revision.
 
 [![CI](https://github.com/archledger/pam_sm_rust/actions/workflows/ci.yml/badge.svg)](https://github.com/archledger/pam_sm_rust/actions/workflows/ci.yml)
-[![Crates.io license shield](https://img.shields.io/crates/l/pamsm.svg)](https://crates.io/crates/pamsm)
 
 Rust FFI wrapper to implement PAM service modules for Linux.
 
@@ -65,4 +64,7 @@ missing so CI remains deterministic and still validates the integration compile 
 
 ## License
 
-Licensed under **GPL-3.0-only**.
+You may redistribute and modify this fork under the GNU General Public
+License, version 3 or (at your option) any later version
+(`GPL-3.0-or-later`). See the [original copyright and license notice](License)
+and the [full GPLv3 text](COPYING).

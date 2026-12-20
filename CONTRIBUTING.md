@@ -10,6 +10,7 @@ binding; it is not a general-purpose fork and does not publish to crates.io.
   Direct pushes to `irlume-patches` and `master` are blocked.
 - Every commit is GPG-signed and carries exactly one `Signed-off-by` trailer
   (DCO). `git commit -S -s` produces both.
+- Submit contributions under the fork's [GPL-3.0-or-later license](readme.md#license).
 - Linear history only; review threads must be resolved before merge.
 - All eight required checks must pass; administrators are not exempt.
 

@@ -2,6 +2,7 @@
 name = "test-module"
 version = "0.1.0"
 authors = ["rca <raphael.catolino@gmail.com>"]
+license = "GPL-3.0-or-later"
 
 [dependencies]
 pamsm = { path = "../", features = ["libpam"] }
