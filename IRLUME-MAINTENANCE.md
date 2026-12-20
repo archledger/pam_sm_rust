@@ -13,11 +13,9 @@ package.
 - crates.io package: `pamsm 0.5.5`
 - crates.io checksum:
   `aad7ddca63c73e80eb4ace88e130c9b513da6ec1284becd9fc1fc385a9a72a64`
-- License: GPL-3.0-only; original copyright and license text are preserved
-
-The Cargo metadata spelling changed from deprecated `GPL-3.0` to
-`GPL-3.0-only`. That describes the existing license accurately and does not
-relicense the code or add an “or later” grant.
+- Upstream [license notice](License): GNU GPL version 3 or, at the
+  recipient's option, any later version. Upstream Cargo metadata used the
+  older identifier `GPL-3.0`.
 
 ## Branches and consumption
 
@@ -217,6 +215,16 @@ one.
   pam_wrapper case passes `tty=tty7` through pamtester and asserts it and an
   unset display; `pamwrap_xdisplay_item` sets `PAM_XDISPLAY` through
   pam_wrapper's `pam_set_items.so`, which pamtester cannot, and asserts it.
+
+### License alignment (2026-12-20)
+
+Archledger licenses its changes under `GPL-3.0-or-later`, matching the
+original notice and Irlume. The library and example manifests now declare
+these terms. [COPYING](COPYING) contains the full GPLv3 text.
+
+The `irlume-0.5.5-patch.1` and `irlume-0.5.5-patch.2` tags retain their
+original `GPL-3.0-only` Cargo metadata. This change leaves both tags and
+Irlume's pinned revision untouched.
 
 ## Updating from upstream
 
